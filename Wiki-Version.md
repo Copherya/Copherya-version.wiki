@@ -1,4 +1,4 @@
-# Copherya Tip #1 : Comment installer la version recommandée de Copherya
+# Télécharger la version recommandée de Copherya
 
 ### Requis :
 ###  - Un compte Minecraft Premium
